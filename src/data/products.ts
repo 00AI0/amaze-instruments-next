@@ -1,0 +1,10 @@
+import type { Product } from "@/types/product";
+
+export const products: Product[] = [
+  { id: "ph-720", slug: "ph-720-benchtop-meter", name: "pH-720 Benchtop Meter", category: "Analytical Instruments", description: "High-accuracy pH and ORP measurement with an intuitive, laboratory-ready interface.", icon: "◉", specifications: ["±0.002 pH accuracy", "Automatic temperature compensation", "GLP-compliant data logging"], featured: true },
+  { id: "spectra-210", slug: "spectra-210-spectrophotometer", name: "Spectra 210 Spectrophotometer", category: "Analytical Instruments", description: "Confident visible-range analysis with stable optics and streamlined workflows.", icon: "◈", specifications: ["320–1100 nm wavelength range", "USB data export", "1 nm spectral bandwidth"], featured: true },
+  { id: "thermo-480", slug: "thermo-480-temperature-controller", name: "Thermo 480 Controller", category: "Industrial Testing", description: "Precision temperature monitoring and control built for continuous operation.", icon: "♨", specifications: ["−40 to 250 °C range", "Dual sensor inputs", "IP65-rated enclosure"], featured: true },
+  { id: "air-guard", slug: "airguard-particle-counter", name: "AirGuard Particle Counter", category: "Environmental Monitoring", description: "Portable cleanroom monitoring with clear reporting and fast sampling.", icon: "⌁", specifications: ["Six particle channels", "0.3 μm sensitivity", "Rechargeable field battery"], featured: true },
+  { id: "balance-520", slug: "balance-520-precision-scale", name: "Balance 520 Precision Scale", category: "Laboratory Equipment", description: "A stable, repeatable weighing platform for everyday precision work.", icon: "⚖", specifications: ["520 g capacity", "0.001 g readability", "Internal calibration"], featured: true },
+  { id: "cal-kit", slug: "calpro-reference-kit", name: "CalPro Reference Kit", category: "Calibration & Standards", description: "Traceable reference solutions to keep measurements accurate and audit-ready.", icon: "◎", specifications: ["NIST-traceable certificate", "Lot-specific documentation", "Secure, labeled packaging"], featured: true },
+];

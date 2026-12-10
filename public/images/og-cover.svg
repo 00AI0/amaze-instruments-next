@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Amaze Instruments</title>
+  <desc id="description">Precision instruments for every process.</desc>
+  <rect width="1200" height="630" fill="#102c52"/>
+  <circle cx="970" cy="325" r="240" fill="#1459b8" fill-opacity=".55"/>
+  <circle cx="970" cy="325" r="165" fill="none" stroke="#d7eaff" stroke-opacity=".35" stroke-width="2"/>
+  <circle cx="970" cy="325" r="100" fill="none" stroke="#d7eaff" stroke-opacity=".35" stroke-width="2"/>
+  <rect x="880" y="235" width="180" height="180" rx="38" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".45" stroke-width="2"/>
+  <path d="m970 272 63 126h-28l-13-29h-45l-13 29h-28l64-126Zm0 54-12 24h24l-12-24Z" fill="#fff"/>
+  <text x="84" y="170" fill="#9dcaff" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="7">AMAZE INSTRUMENTS</text>
+  <text x="80" y="284" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">Precision for</text>
+  <text x="80" y="355" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">every process.</text>
+  <text x="84" y="420" fill="#d7eaff" font-family="Arial, Helvetica, sans-serif" font-size="24">Laboratory and industrial instruments, backed by experts.</text>
+</svg>
